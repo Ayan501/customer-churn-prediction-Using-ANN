@@ -1,0 +1,9 @@
+# Use Python 3.10-3.11 for TensorFlow 2.14/2.15 compatibility.
+numpy<2
+pandas
+matplotlib
+seaborn
+scikit-learn
+tensorflow==2.15.0
+streamlit
+tensorboard
