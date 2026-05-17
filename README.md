@@ -4,10 +4,6 @@ A complete end-to-end machine learning project that predicts whether a bank cust
 
 ---
 
-##  Live Demo
-
-> *(Deploy on Streamlit Cloud and add link here)*
-
 ---
 
 ##  Problem Statement
